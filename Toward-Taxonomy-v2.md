@@ -8,25 +8,25 @@ Here is the draft list of categories of information planned for the new, enlarge
 
 ### People
 
-The existing "people" categories of "presidents" and "secretaries" were actually misnomers; they will be renamed as "presidential administrations" and "secretarial tenures", to reflect our actual usage of these categories. This will allow "people" to truly be a database of individual people.
+The original taxonomy's "people" categories of "presidents" and "secretaries" were actually misnomers; they will be renamed as "presidential administrations" and "secretarial tenures" in the new version, to reflect our actual usage of these categories. This will allow "people" to truly be a database of individual people.
 
 People are core to hsg datasets, and some work has been done to create a unified "people" database. It was assembled from FRUS lists of persons, POCOM, Travels of the Secretary and President, and Visits of Foreign Leaders and Heads of State. Each person has a unique ID and fields for preferred and alternate names, dates of birth/death, descriptions, and links to the source of each spelling and description.
 
 ### Places
 
-Various sections/publications on hsg are organized or browsable by "country": Countries (Recognitions and Relations AKA "rdcr"), Travels, Visits, and POCOM. The greatest effort thus far toward creating a unified "places" database is the "gsh" repository (historical place name database), which used INR's lists of independent states, dependencies, and other areas of special sovereignty as the basis for today's map and, with help from VSFS students, extended to include the predecessors of entries on today's map back to ~1776.
+The existing taxonomy has a list of places, drawn from INR's lists of independent states, dependencies, and areas of special sovereignty. This taxonomy has been applied to FRUS volumes and Milestones essays (retired) as well as HSA. Many sections/publications on hsg are also organized by their own publication-specific or not-yet-entirely-unified lists of countries: Countries (Recognitions and Relations AKA "rdcr"), Travels, Visits, and POCOM. The greatest effort thus far toward creating a unified "places" database is the "gsh" repository (historical place name database), which, with help from VSFS students, extended INR's lists to include the predecessors of entries on today's map back to ~1776. POCOM is already pulling from "gsh" for some historical country names, but much work remains to apply the country names database to existing publications and datasets. The "gsh" repository also contains a preliminary list of locales (cities) and posts, built from the Consular Cards index and current posts.
 
 ### Events
 
-We have no consolidated list of events, though certain entries from the "tags" database (i.e., the taxonomy) could be moved into this category, and the (retired) Milestones essays could be useful for reference.
+Besides a small number of events listed in the current taxonomy, we have no master list of events. The (retired) Milestones essays could be useful for reference. This is an area ripe for expansion, perhaps by consulting existing FRUS back-of-book indexes.
 
 ### Organizations
 
-We have no consolidated list of organizations, though the "pocom" database (i.e., Principal Officers and Chiefs of Mission) and the offshoot "principal-officers" dataset (an attempt to create a historical DOS organization database) could be useful for DOS organization. 
+We have no consolidated list of organizations, though POCOM and the offshoot "principal-officers" dataset (an attempt to create a historical DOS organization database) could be useful for DOS organization. 
 
 ### Mandates
 
-We have no consolidated list of mandates (legislation, treaties, agreements), but some exist in the "tags" database.
+We have no consolidated list of mandates (legislation, treaties, agreements), but some exist in the "tags" database. Certainly this category runs through many datasets and publications.
 
 ### Presidential Administrations and Secretarial Tenures
 
@@ -38,7 +38,7 @@ Many of the existing entries in the "subjects" section of the taxonomy that are 
 
 ## Repositories
 
-The following table lists all public HistoryAtState repositories and, for each, notes which categories of metadata the repository could contribute to building.
+The following table lists all public HistoryAtState repositories and, for each, notes which categories of metadata the repository could contribute to building. A check mark (✓) indicates a significant source of information for a category, whereas a dash (-) indicates little or no directly significant information.
 
 | Resource | People | Places | Events | Orgs | Mandates | Pres. Admins | Sec. Tenures | Topics | Other |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
