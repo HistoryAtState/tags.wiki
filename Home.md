@@ -1,3 +1,3 @@
 Welcome to the tags wiki!
 
-- [Sources of metadata](sources-of-metadata): Notes on the various locations of different categories of metadata across HistoryAtState repositories
+- [Toward Taxonomy v2](https://github.com/HistoryAtState/tags/wiki/Toward-Taxonomy-v2): Notes on the successor to the current taxonomy, along with reference locations for different categories of metadata across HistoryAtState repositories
