@@ -1,0 +1,72 @@
+## Background
+
+The current taxonomy (v1) has served us well but needs to be expanded to include additional entries and reorganized—indeed, re-conceptualized—to accommodate additional categories and facilitate an expanded set of uses, including site-wide search and discovery and enrichment of document-level metadata. For lack of a better term, we'll call the new effort Taxonomy v2.
+
+## Categories
+
+Here is the draft list of categories of information planned for the new, enlarged taxonomy, with notes on the repositories that contain information that could contribute to each.
+
+### People
+
+The existing "people" categories of "presidents" and "secretaries" were actually misnomers; they will be renamed as "presidential administrations" and "secretarial tenures", to reflect our actual usage of these categories. This will allow "people" to truly be a database of individual people.
+
+People are core to hsg datasets, and some work has been done to create a unified "people" database. It was assembled from FRUS lists of persons, POCOM, Travels of the Secretary and President, and Visits of Foreign Leaders and Heads of State. Each person has a unique ID and fields for preferred and alternate names, dates of birth/death, descriptions, and links to the source of each spelling and description.
+
+### Places
+
+Various sections/publications on hsg are organized or browsable by "country": Countries (Recognitions and Relations AKA "rdcr"), Travels, Visits, and POCOM. The greatest effort thus far toward creating a unified "places" database is the "gsh" repository (historical place name database), which used INR's lists of independent states, dependencies, and other areas of special sovereignty as the basis for today's map and, with help from VSFS students, extended to include the predecessors of entries on today's map back to ~1776.
+
+### Events
+
+We have no consolidated list of events, though certain entries from the "tags" database (i.e., the taxonomy) could be moved into this category, and the (retired) Milestones essays could be useful for reference.
+
+### Organizations
+
+We have no consolidated list of organizations, though the "pocom" database (i.e., Principal Officers and Chiefs of Mission) and the offshoot "principal-officers" dataset (an attempt to create a historical DOS organization database) could be useful for DOS organization. 
+
+### Mandates
+
+We have no consolidated list of mandates (legislation, treaties, agreements), but some exist in the "tags" database.
+
+### Presidential Administrations and Secretarial Tenures
+
+See "People" above.
+
+### Topics
+
+Many of the existing entries in the "subjects" section of the taxonomy that are not pulled into events, mandates, organizations, etc. can stay and form the basis of a greatly expanded set of topics.
+
+## Repositories
+
+The following table lists all public HistoryAtState repositories and, for each, notes which categories of metadata the repository could contribute to building.
+
+| Resource | People | Places | Events | Orgs | Mandates | Pres. Admins | Sec. Tenures | Topics | Other |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| administrative-timeline | - | - | ✓ | ✓ | ✓ | - | - | - | - |
+| carousel | - | - | - | - | - | - | - | - | ✓ |
+| conferences | - | - | - | - | - | - | - | - | ✓ |
+| frus | ✓ | - | ✓ | ✓ | - | - | - | - | - |
+| frus-history | ✓ | - | ✓ | ✓ | ✓ | - | - | - | - |
+| gsh | - | ✓ | - | - | - | - | - | - | - |
+| hac | ✓ | - | - | - | - | - | - | - | ✓ |
+| milestones | - | - | ✓ | - | ✓ | - | - | - | - |
+| op/buildings | - | ✓ | - | ✓ | - | - | - | - | - |
+| op/faq | - | - | - | - | - | - | - | - | ✓ |
+| op/secretary-bios | ✓ | - | - | - | - | - | ✓ | - | - |
+| op/serial-set | - | - | - | - | - | - | - | - | ✓ |
+| op/vietnam-guide | - | - | - | - | - | - | - | - | ✓ |
+| op/views-from-the-embassy | - | - | - | - | - | - | - | - | ✓ |
+| people | ✓ | - | - | - | - | - | - | - | - |
+| pocom | ✓ | - | - | ✓ | - | - | - | - | - |
+| rdcr | - | ✓ | - | - | - | - | - | - | - |
+| tags | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | - |
+| terms | - | - | - | - | - | - | - | - | - |
+| travels | ✓ | ✓ | - | - | - | - | - | - | - |
+| tumblr | - | - | - | - | - | - | - | - | ✓ |
+| twitter | - | - | - | - | - | - | - | - | ✓ |
+| visits | ✓ | ✓ | - | - | - | - | - | - | - |
+| wwdai | - | - | - | - | - | - | - | - | ✓ |
+| - | - | - | - | - | - | - | - | - | - |
+
+
+
