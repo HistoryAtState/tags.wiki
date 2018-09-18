@@ -14,7 +14,9 @@ People are core to hsg datasets, and some work has been done to create a unified
 
 ### Places
 
-The existing taxonomy has a list of places, drawn from INR's lists of independent states, dependencies, and areas of special sovereignty. This taxonomy has been applied to FRUS volumes and Milestones essays (retired) as well as HSA. Many sections/publications on hsg are also organized by their own publication-specific or not-yet-entirely-unified lists of countries: Countries (Recognitions and Relations AKA "rdcr"), Travels, Visits, and POCOM. The greatest effort thus far toward creating a unified "places" database is the "gsh" repository (historical place name database), which, with help from VSFS students, extended INR's lists to include the predecessors of entries on today's map back to ~1776. POCOM is already pulling from "gsh" for some historical country names, but much work remains to apply the country names database to existing publications and datasets. The "gsh" repository also contains a preliminary list of locales (cities) and posts, built from the Consular Cards index and current posts.
+The existing taxonomy has a list of places, drawn from INR's lists of independent states, dependencies, and areas of special sovereignty. This taxonomy has been applied to FRUS volumes and Milestones essays (retired) as well as HSA. Many sections/publications on hsg are also organized by their own publication-specific or not-yet-entirely-unified lists of countries: Countries (Recognitions and Relations AKA "rdcr"), Travels, Visits, and POCOM. The greatest effort thus far toward creating a unified "places" database is the "gsh" repository (historical place name database), which, with help from VSFS students, extended INR's lists to include the predecessors of entries on today's map back to ~1776. POCOM is already pulling from "gsh" for some historical country names, but much work remains to apply the country names database to existing publications and datasets. The "gsh" repository also contains a preliminary list of locales (cities) and posts, built from the Consular Cards index and current posts. 
+
+Also, MRD could be a promising for current countries, posts, etc.
 
 ### Events
 
@@ -26,7 +28,7 @@ We have no consolidated list of organizations, though POCOM and the offshoot "pr
 
 ### Mandates
 
-We have no consolidated list of mandates (legislation, treaties, agreements), but some exist in the "tags" database. Certainly this category runs through many datasets and publications.
+We have no consolidated list of mandates (legislation, treaties, agreements), but some exist in the current taxonomy. Certainly this category runs through many datasets and publications.
 
 ### Presidential Administrations and Secretarial Tenures
 
