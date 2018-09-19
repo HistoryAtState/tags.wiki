@@ -37,7 +37,7 @@ Domestic, international, or multinational laws, legislation, treaties, and agree
 **_Current Status:_**
 We have no consolidated list of mandates (legislation, treaties, agreements), but some exist in the current taxonomy. Certainly this category runs through many datasets and publications.
 
-**_Related Sources and Vocabularies:_ **
+**_Related Sources and Vocabularies:_**
 * Code of Federal Regulations: https://www.archives.gov/federal-register/cfr
 * Department of State Treaties in Force: https://www.state.gov/s/l/treaty/tif/index.htm
 * Library of Congress Subject Headings: http://id.loc.gov/authorities/subjects.html
