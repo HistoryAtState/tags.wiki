@@ -8,25 +8,36 @@ Here is the draft list of categories of information planned for the new, enlarge
 
 ### Events
 
-Besides a small number of events listed in the current taxonomy, we have no master list of events. The (retired) Milestones essays could be useful for reference. This is an area ripe for expansion, perhaps by consulting existing FRUS back-of-book indexes.
+**Preliminary Definition:** Significant happening(s) that may span a defined period of time (e.g. Cuban Missile Crisis or Dumbarton Oaks Conference, 1944) or broader, open-ended period (e.g. Arab-Israeli Dispute) and may be geographically concentrated (e.g. Suez Crisis) or disperse (e.g. World War II). Events may have individual, organizational, or governmental participation. Events need not be conflict-related.
+
+**Examples:**
+* Hungarian Revolution, 1956
+* Indian Ocean Tsunami, 2004
+* Korean War, 1950-1953
+* Operation Babylift, 1975
+
+**Current Status:** Besides a small number of events listed in the current taxonomy, we have no master list of events. The (retired) Milestones essays could be useful for reference. This is an area ripe for expansion, perhaps by consulting existing FRUS back-of-book indexes.
+**Related Vocabularies:** 
+* Library of Congress Subject Headings
+* 
 
 ### Mandates
 
-We have no consolidated list of mandates (legislation, treaties, agreements), but some exist in the current taxonomy. Certainly this category runs through many datasets and publications.
+**Current Status:** We have no consolidated list of mandates (legislation, treaties, agreements), but some exist in the current taxonomy. Certainly this category runs through many datasets and publications.
 
 ### Organizations
 
-We have no consolidated list of organizations, though POCOM and the offshoot "principal-officers" dataset (an attempt to create a historical DOS organization database) could be useful for DOS organization. 
+**Current Status:** We have no consolidated list of organizations, though POCOM and the offshoot "principal-officers" dataset (an attempt to create a historical DOS organization database) could be useful for DOS organization. 
 
 ### People
 
-The original taxonomy's "people" categories of "presidents" and "secretaries" were actually misnomers; they will be renamed as "presidential administrations" and "secretarial tenures" in the new version, to reflect our actual usage of these categories. This will allow "people" to truly be a database of individual people.
+**Current Status:** The original taxonomy's "people" categories of "presidents" and "secretaries" were actually misnomers; they will be renamed as "presidential administrations" and "secretarial tenures" in the new version, to reflect our actual usage of these categories. This will allow "people" to truly be a database of individual people.
 
 People are core to hsg datasets, and some work has been done to create a unified "people" database. It was assembled from FRUS lists of persons, POCOM, Travels of the Secretary and President, and Visits of Foreign Leaders and Heads of State. Each person has a unique ID and fields for preferred and alternate names, dates of birth/death, descriptions, and links to the source of each spelling and description.
 
 ### Places
 
-The existing taxonomy has a list of places, drawn from INR's lists of independent states, dependencies, and areas of special sovereignty. This taxonomy has been applied to FRUS volumes and Milestones essays (retired) as well as HSA. Many sections/publications on hsg are also organized by their own publication-specific or not-yet-entirely-unified lists of countries: Countries (Recognitions and Relations AKA "rdcr"), Travels, Visits, and POCOM. The greatest effort thus far toward creating a unified "places" database is the "gsh" repository (historical place name database), which, with help from VSFS students, extended INR's lists to include the predecessors of entries on today's map back to ~1776. POCOM is already pulling from "gsh" for some historical country names, but much work remains to apply the country names database to existing publications and datasets. The "gsh" repository also contains a preliminary list of locales (cities) and posts, built from the Consular Cards index and current posts. 
+**Current Status:** The existing taxonomy has a list of places, drawn from INR's lists of independent states, dependencies, and areas of special sovereignty. This taxonomy has been applied to FRUS volumes and Milestones essays (retired) as well as HSA. Many sections/publications on hsg are also organized by their own publication-specific or not-yet-entirely-unified lists of countries: Countries (Recognitions and Relations AKA "rdcr"), Travels, Visits, and POCOM. The greatest effort thus far toward creating a unified "places" database is the "gsh" repository (historical place name database), which, with help from VSFS students, extended INR's lists to include the predecessors of entries on today's map back to ~1776. POCOM is already pulling from "gsh" for some historical country names, but much work remains to apply the country names database to existing publications and datasets. The "gsh" repository also contains a preliminary list of locales (cities) and posts, built from the Consular Cards index and current posts. 
 
 Also, MRD could be a promising for current countries, posts, etc.
 
@@ -40,7 +51,7 @@ See [People](#people).
 
 ### Topics
 
-Many of the existing entries in the "subjects" section of the taxonomy that are not pulled into events, mandates, organizations, etc. can stay and form the basis of a greatly expanded set of topics.
+**Current Status:** Many of the existing entries in the "subjects" section of the taxonomy that are not pulled into events, mandates, organizations, etc. can stay and form the basis of a greatly expanded set of topics.
 
 ## Repositories
 
