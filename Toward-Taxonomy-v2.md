@@ -32,11 +32,11 @@ Also, MRD could be a promising for current countries, posts, etc.
 
 ### Presidential Administrations
 
-See "People" above.
+See [People](#people).
 
 ### Secretarial Tenures
 
-See "People" above.
+See [People](#people).
 
 ### Topics
 
