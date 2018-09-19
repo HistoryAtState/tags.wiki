@@ -1,10 +1,12 @@
 ## Background
 
-The current taxonomy (v1) has served us well but needs to be expanded to include additional entries and reorganized—indeed, re-conceptualized—to accommodate additional categories and facilitate an expanded set of uses, including site-wide search and discovery and enrichment of document-level metadata. For lack of a better term, we'll call the new effort Taxonomy v2.
+The current taxonomy (v1) has served us well but 1) needs to be expanded to include additional entries and 2) reorganized—indeed, re-conceptualized—to accommodate additional categories and facilitate an expanded set of uses, including site-wide search and discovery and enrichment of document-level metadata. 
+
+For lack of a better term, we'll call the new effort Taxonomy v2.
 
 ## Categories
 
-Here is the draft list of categories of information planned for the new, enlarged taxonomy, with notes on the repositories that contain information that could contribute to each.
+Listed below are planned categories of information for the new, enlarged taxonomy.  Entries include preliminary definitions, examples, current status notes that point to existing HistoryAtState repositories containing relevant data, and related sources and vocabularies.
 
 ### Events
 
