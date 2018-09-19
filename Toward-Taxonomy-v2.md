@@ -38,7 +38,7 @@ We have no consolidated list of mandates (legislation, treaties, agreements), bu
 **Related Sources and Vocabularies:** 
 * Code of Federal Regulations: https://www.archives.gov/federal-register/cfr
 * Department of State Treaties in Force: https://www.state.gov/s/l/treaty/tif/index.htm
-* Library of Congress Subject Headings
+* Library of Congress Subject Headings: http://id.loc.gov/authorities/subjects.html
 * U.S. Code: https://www.law.cornell.edu/uscode/text
 
 ### Organizations
@@ -73,7 +73,7 @@ The original taxonomy's "people" categories of "presidents" and "secretaries" we
 People are core to hsg datasets, and some work has been done to create a unified "people" database. It was assembled from FRUS lists of persons, POCOM, Travels of the Secretary and President, and Visits of Foreign Leaders and Heads of State. Each person has a unique ID and fields for preferred and alternate names, dates of birth/death, descriptions, and links to the source of each spelling and description.
 
 **Related Sources and Vocabularies:** 
-* Library of Congress Name Authority File
+* Library of Congress Name Authority File: http://id.loc.gov/authorities/names.html
 * 
 
 ### Places
@@ -92,7 +92,7 @@ The existing taxonomy has a list of places, drawn from INR's lists of independen
 **Related Sources and Vocabularies:** 
 * Department of State Independent States in the World: https://www.state.gov/s/inr/rls/4250.htm
 * Department of State Dependencies and Areas of Special Sovereignty: https://www.state.gov/s/inr/rls/10543.htm
-* Library of Congress Subject Headings
+* Library of Congress Subject Headings: http://id.loc.gov/authorities/subjects.html
 * MARC Countries
 * Master Reference Database (MRD)
 * 
@@ -112,7 +112,7 @@ _Note: In cases where the individual President is present in the text, it is app
 See [People](#people).
 
 **Related Sources and Vocabularies:** 
-* Library of Congress Name Authority File
+* Library of Congress Name Authority File: http://id.loc.gov/authorities/names.html
 
 ### Secretarial Tenures
 
@@ -140,10 +140,13 @@ Conceptual categories that are the subject of texts related to U.S. foreign poli
 Many of the existing entries in the "subjects" section of the taxonomy that are not pulled into events, mandates, organizations, etc. can stay and form the basis of a greatly expanded set of topics.
 
 **Example(s):**
-* Library of Congress Subject Headings
+* Foreign aid
+* Political prisoners
+* Nuclear weapons
 
 **Related Sources and Vocabularies:** 
-* 
+* Department of State Subject Tags Categories: https://fam.state.gov/FAM/05FAH03/05FAH030110.html
+* Library of Congress Subject Headings: http://id.loc.gov/authorities/subjects.html
 
 ## HistoryAtState Repositories
 
