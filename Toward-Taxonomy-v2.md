@@ -6,7 +6,7 @@ For lack of a better term, we'll call the new effort Taxonomy v2.
 
 ## Categories
 
-Listed below are planned categories of information for the new, enlarged taxonomy.  Entries include preliminary definitions, examples, current status notes that point to existing HistoryAtState repositories containing relevant data, and related sources and vocabularies.
+Listed below are planned categories of information for the new, enlarged taxonomy.  Entries include preliminary definitions, tentative examples, current status notes that point to existing HistoryAtState repositories containing relevant data, and related sources and vocabularies.
 
 ### Events
 
