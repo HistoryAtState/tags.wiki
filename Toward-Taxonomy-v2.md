@@ -134,7 +134,7 @@ See [People](#people).
 ### Topics
 
 **Definition:** 
-Conceptual categories that are the subject of texts.
+Conceptual categories that are the subject of texts related to U.S. foreign policy.
 
 **Current Status:** 
 Many of the existing entries in the "subjects" section of the taxonomy that are not pulled into events, mandates, organizations, etc. can stay and form the basis of a greatly expanded set of topics.
