@@ -93,7 +93,7 @@ The existing taxonomy has a list of places, drawn from INR's lists of independen
 * Department of State Independent States in the World: https://www.state.gov/s/inr/rls/4250.htm
 * Department of State Dependencies and Areas of Special Sovereignty: https://www.state.gov/s/inr/rls/10543.htm
 * Library of Congress Subject Headings: http://id.loc.gov/authorities/subjects.html
-* MARC Countries
+* MARC Countries: http://www.loc.gov/marc/countries/
 * Master Reference Database (MRD)
 * 
 
