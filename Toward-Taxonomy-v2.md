@@ -65,7 +65,7 @@ Individuals who authored, received, participated, and/or were mentioned in texts
 **Example(s):**
 * Kissinger, Henry A.
 * Nixon, Richard
-* Ridgway, Rozanne ("Roz")
+* Ridgway, Rozanne L. ("Roz")
 
 **Current Status:** 
 The original taxonomy's "people" categories of "presidents" and "secretaries" were actually misnomers; they will be renamed as "presidential administrations" and "secretarial tenures" in the new version, to reflect our actual usage of these categories. This will allow "people" to truly be a database of individual people.
