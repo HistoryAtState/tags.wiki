@@ -6,6 +6,18 @@ The current taxonomy (v1) has served us well but needs to be expanded to include
 
 Here is the draft list of categories of information planned for the new, enlarged taxonomy, with notes on the repositories that contain information that could contribute to each.
 
+### Events
+
+Besides a small number of events listed in the current taxonomy, we have no master list of events. The (retired) Milestones essays could be useful for reference. This is an area ripe for expansion, perhaps by consulting existing FRUS back-of-book indexes.
+
+### Mandates
+
+We have no consolidated list of mandates (legislation, treaties, agreements), but some exist in the current taxonomy. Certainly this category runs through many datasets and publications.
+
+### Organizations
+
+We have no consolidated list of organizations, though POCOM and the offshoot "principal-officers" dataset (an attempt to create a historical DOS organization database) could be useful for DOS organization. 
+
 ### People
 
 The original taxonomy's "people" categories of "presidents" and "secretaries" were actually misnomers; they will be renamed as "presidential administrations" and "secretarial tenures" in the new version, to reflect our actual usage of these categories. This will allow "people" to truly be a database of individual people.
@@ -18,19 +30,11 @@ The existing taxonomy has a list of places, drawn from INR's lists of independen
 
 Also, MRD could be a promising for current countries, posts, etc.
 
-### Events
+### Presidential Administrations
 
-Besides a small number of events listed in the current taxonomy, we have no master list of events. The (retired) Milestones essays could be useful for reference. This is an area ripe for expansion, perhaps by consulting existing FRUS back-of-book indexes.
+See "People" above.
 
-### Organizations
-
-We have no consolidated list of organizations, though POCOM and the offshoot "principal-officers" dataset (an attempt to create a historical DOS organization database) could be useful for DOS organization. 
-
-### Mandates
-
-We have no consolidated list of mandates (legislation, treaties, agreements), but some exist in the current taxonomy. Certainly this category runs through many datasets and publications.
-
-### Presidential Administrations and Secretarial Tenures
+### Secretarial Tenures
 
 See "People" above.
 
