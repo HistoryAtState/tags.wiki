@@ -1,5 +1,7 @@
 ## Background
 
+The Office of the Historian Subject Taxonomy of U.S. Foreign Relations was initially conceived in 2012 by Aaron Marrs and created by Eric Cozens in consultation with Aaron Marrs and Joe Wicentowski. It was intended to be used to be applied to Office of the Historian internal studies and collected resources, as well as online publications such the volumes of the _Foreign Relations_ series electronic edition and the _Milestones in U.S. Foreign Relations_ web-based articles.  With 500+ terms (over half of which were names of U.S. Presidents and Secretaries of State or names of countries), it was a lean, selective listing of subjects intended to group disparate resources together for discovery, not an attempt to recreate the AFR keyword compendium or the Library of Congress Subject Headings.  Once the taxonomy was created, the Office began applying the taxonomy to a number of resources, including every volume in the FRUS series, with the help of VSFS interns.  In 2015, the Department of State's Bunche Library submitted the taxonomy to the Library of Congress, and it was registered as "sthus" in https://www.loc.gov/standards/sourcelist/subject.html. 
+
 The current taxonomy (v1) has served us well but 1) needs to be expanded to include additional entries and 2) reorganized—indeed, re-conceptualized—to accommodate additional categories and facilitate an expanded set of uses, including site-wide search and discovery and enrichment of document-level metadata. 
 
 For lack of a better term, we'll call the new effort Taxonomy v2.
